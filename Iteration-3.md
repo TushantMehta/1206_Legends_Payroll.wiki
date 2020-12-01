@@ -5,8 +5,8 @@ This place is for all detail about iteration 3:
 
 In iteration three we are on the third stage of developing our Payroll site, in this iteration we are intensifying our project by developing advance features. We have developed three new features for employees. Now employees can add, edit or delete their bank Information in the BankInfo feature. In the employeesLeave feature, Employees can add their leave from work and even delete it. In the ShiftInfo feature, employees can add shift and hours of their work.  
 ## Tushant Mehta - Worked on the Bank Information page (3 marks)
-## Jaisika Singh - worked on Leave Management Page (4 marks)
-## Varun Sidhu - Worked on Shift Management page (3 marks)
+## Jaisika Singh - worked on Leave Management Page (3 marks)
+## Varun Sidhu - Worked on Shift Management page (4 marks)
 
 You can find out about feature in Releasenotes.md 
 As well as, As here we provide use cases, class diagrams and wireframes for our website.
