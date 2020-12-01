@@ -85,7 +85,7 @@ Where I took help:
 I need help with the delete functionality.
 
 
-**Varun - **
+**Varun -**
 
 what I did till last meeting:
 I started working on manage shift page. 
