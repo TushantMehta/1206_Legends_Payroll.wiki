@@ -63,7 +63,7 @@ Manage Leaves:
 23 November -
 we have a 20 minutes meeting.
 
-Tushant-
+**Tushant-**
 What I did till last meeting:
 I started working on Bank Info profile page, adding checks and logics to page
 
@@ -73,7 +73,7 @@ I worked on adding fucntions to my page, also making sure that my code is compli
 Where I took help:
 I took help in connecting to sql database.
 
-Jaisika -
+**Jaisika -**
 
 what I did till last meeting:
 I started working on manage leave page, by putting adding and delete option for it. 
@@ -85,7 +85,7 @@ Where I took help:
 I need help with the delete functionality.
 
 
-Varun - 
+**Varun - **
 
 what I did till last meeting:
 I started working on manage shift page. 
