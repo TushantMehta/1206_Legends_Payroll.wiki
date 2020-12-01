@@ -1,15 +1,12 @@
 ## ### Welcome to the Payroll wiki!
 ### **Welcome to the Legends-PayrollProject- wiki!**
 
-This place is for all detail about iteration 2:
+This place is for all detail about iteration 3:
 
-In iteration two we are on the second stage of developing our Payroll site, in this iteration we are intensifying our project by developing advance features We have developed a edit profile page for our website through which employers can edit their profile. We also have made a Manage employees page in which we can add or delete employees accordingly. We also have customer service page which provides the information of our website. 
-## Tushant Mehta - Worked on the Edit Profile page (3 marks)
-## Jaisika Singh - worked on Manage Employees Page (4 marks)
-## Varun Sidhu - Worked on customer service page (3 marks)
-
-## Here is the link of iteration#2 featuers: 
-https://studentvcc-my.sharepoint.com/personal/000435076_student_vcc_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F000435076%5Fstudent%5Fvcc%5Fca%2FDocuments%2FPayroll%2FIteration2&originalPath=aHR0cHM6Ly9zdHVkZW50dmNjLW15LnNoYXJlcG9pbnQuY29tLzpmOi9nL3BlcnNvbmFsLzAwMDQzNTA3Nl9zdHVkZW50X3ZjY19jYS9FcWxESlN1bEtUNUx1aFcyZGgxLXlDSUI4Mm5aX2E2V1RWSE0wRXZuOE1yVWJBP3J0aW1lPUpqNU9ZbVNPMkVn
+In iteration three we are on the third stage of developing our Payroll site, in this iteration we are intensifying our project by developing advance features. We have developed three new features for employees. Now employees can add, edit or delete their bank Information in the BankInfo feature. In the employeesLeave feature, Employees can add their leave from work and even delete it. In the ShiftInfo feature, employees can add shift and hours of their work.  
+## Tushant Mehta - Worked on the Bank Information page (3 marks)
+## Jaisika Singh - worked on Leave Management Page (4 marks)
+## Varun Sidhu - Worked on Shift Management page (3 marks)
 
 You can find out about feature in Releasenotes.md 
 As well as, As here we provide use cases, class diagrams and wireframes for our website.
@@ -17,68 +14,72 @@ As well as, As here we provide use cases, class diagrams and wireframes for our 
 ***
 
 ### **Our use cases are:**
-Edit Profile:
+Manage Shifts:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/useCase/EditProfile.png)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(2).jpeg)
 
-Manage Employees:
+Manage Bank Information:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/useCase/manageEmp.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(3).jpeg)
 
-Customer Service:
+Manage Leaves:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/useCase/customerService.jpeg)
-
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(4).jpeg)
 
 
 ### **Our class diagram:**
 
-Employee:
+Manage Shifts:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/classDiagram/employees.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/class_diagram/WhatsApp%20Image%202020-11-30%20at%208.53.27%20PM.jpeg)
 
+Manage Bank Information:
+
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/class_diagram/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM.jpeg)
+
+Manage Leaves:
+
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/class_diagram/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(1).jpeg)
 
 ### **WireFrames:**
 
-Edit Profile:
+Manage Shifts:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/editProfile.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/wireframe/WhatsApp%20Image%202020-11-30%20at%207.20.17%20PM.jpeg)
 
-Manage Employees:
+Manage Bank Information:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/manageEmployees.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/wireframe/WhatsApp%20Image%202020-11-30%20at%207.20.41%20PM.jpeg)
 
-Customer Service:
+Manage Leaves:
 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/customerService.jpeg)
-
-
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/wireframe/WhatsApp%20Image%202020-11-30%20at%207.19.59%20PM.jpeg)
 
 ***
 
 
 
 ### **Meeting detail:**
-12 November -
-we have a 15 minutes meeting.
+23 November -
+we have a 20 minutes meeting.
 
 Tushant-
 What I did till last meeting:
-I started working on edit profile page, adding checks and logics to page
+I started working on Bank Info profile page, adding checks and logics to page
 
 What I did after this meeting:
-I worked on checking and saving data, also making sure that my code is compliant to the instructions given.
+I worked on adding fucntions to my page, also making sure that my code is compliant to the instructions given.
 
 Where I took help:
-I took help in redirecting the page.
+I took help in connecting to sql database.
 
 Jaisika -
 
 what I did till last meeting:
-I started working on Manage Employees page, by putting adding and delete option for it. 
+I started working on manage leave page, by putting adding and delete option for it. 
 
 What I did after this meeting:
-I worked on my code as I was facing some issues with saving the data and loading it.
+I worked on the functions of the page and also added stylesheet to it.
 
 Where I took help:
 I need help with the delete functionality.
@@ -87,11 +88,11 @@ I need help with the delete functionality.
 Varun - 
 
 what I did till last meeting:
-I started working on customer service page. 
+I started working on manage shift page. 
 
 What I did after this meeting:
 I started redirecting to my page from the home page and made sure that all the functionalities would work.
 
 Where I took help:
-I need help with fetchAPI.
+I need help with mysql.
 
