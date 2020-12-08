@@ -18,9 +18,9 @@ Manage Shifts:
 
 ![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(2).jpeg)
 
-Manage Attendance:
+Manage Salary:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(3).jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/use_case/salary_managemnet.jpeg)
 
 Manage Leaves:
 
