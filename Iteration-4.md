@@ -14,24 +14,24 @@ As well as, As here we provide use cases, class diagrams and wireframes for our 
 ***
 
 ### **Our use cases are:**
-Manage Shifts:
+Manage Tax:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(2).jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/tree/master/Diagrams/iteration%204/use_case/tax_detail.jpeg)
 
 Manage Salary:
 
 ![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/use_case/salary_management.jpeg)
 
-Manage Leaves:
+Manage attendance:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/use%20case/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(4).jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/tree/master/Diagrams/iteration%204/use_case/attendance.png)
 
 
 ### **Our class diagram:**
 
-Manage Shifts:
+Manage Tax:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/class_diagram/WhatsApp%20Image%202020-11-30%20at%208.53.27%20PM.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/tree/master/Diagrams/iteration%204/class/tax_detail.jpeg)
 
 Manage Attendance:
 
