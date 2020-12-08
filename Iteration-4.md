@@ -20,7 +20,7 @@ Manage Shifts:
 
 Manage Salary:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/use_case/salary_managemnet.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/use_case/salary_management.jpeg)
 
 Manage Leaves:
 
