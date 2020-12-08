@@ -16,7 +16,7 @@ As well as, As here we provide use cases, class diagrams and wireframes for our 
 ### **Our use cases are:**
 Manage Tax:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/tree/master/Diagrams/iteration%204/use_case/tax_detail.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/use_case/tax_detail.jpeg)
 
 Manage Salary:
 
@@ -30,7 +30,7 @@ Manage attendance:
 
 Manage Tax:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/tree/master/Diagrams/iteration%204/class/tax_detail.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/class/tax_detail.jpeg)
 
 Manage Attendance:
 
