@@ -24,8 +24,7 @@ Manage Salary:
 
 Manage attendance:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/tree/master/Diagrams/iteration%204/use_case/attendance.png)
-
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/use_case/attendance.png)
 
 ### **Our class diagram:**
 
@@ -35,25 +34,25 @@ Manage Tax:
 
 Manage Attendance:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/class_diagram/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/class/attendance.png)
 
-Manage Leaves:
+Manage salaries:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/class_diagram/WhatsApp%20Image%202020-11-30%20at%208.53.28%20PM%20(1).jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/class/salary_management.jpeg)
 
 ### **WireFrames:**
 
-Manage Shifts:
+Manage Tax:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/wireframe/WhatsApp%20Image%202020-11-30%20at%207.20.17%20PM.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/wireframe/tax_detail.jpeg)
 
 Manage Attendance:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/wireframe/WhatsApp%20Image%202020-11-30%20at%207.20.41%20PM.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/wireframe/attendance.png)
 
-Manage Leaves:
+Manage Salary:
 
-![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%203/wireframe/WhatsApp%20Image%202020-11-30%20at%207.19.59%20PM.jpeg)
+![](https://github.com/TushantMehta/1206_Legends_Payroll/blob/master/Diagrams/iteration%204/wireframe/salary_management.jpeg)
 
 ***
 
